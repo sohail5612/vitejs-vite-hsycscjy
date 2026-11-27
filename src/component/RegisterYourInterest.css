@@ -1,0 +1,185 @@
+.interest-section {
+  width: 100%;
+  padding: 96px 24px;
+  background: #fbf5f7;
+}
+
+.interest-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+/* Left Content */
+
+.interest-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.interest-dash {
+  width: 36px;
+  height: 3px;
+  background: #ea4335;
+  border-radius: 999px;
+}
+
+.interest-content h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.8px;
+}
+
+.interest-description {
+  max-width: 513px;
+  margin: 0 0 16px;
+  color: #6b6375;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.interest-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 28px;
+  background: #ea4335;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.interest-phone:hover {
+  background: #d93429;
+}
+
+.interest-note {
+  max-width: 500px;
+  margin: 4px 0 0;
+  color: #6b6375;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+/* Form Card */
+
+.interest-form-card {
+  width: 100%;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e0e7f0;
+  border-radius: 12px;
+  box-shadow: 0 10px 14px rgba(15, 23, 42, 0.1);
+}
+
+.interest-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.interest-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.interest-field label {
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.interest-field input,
+.interest-field select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #e0e7f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #393342;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.interest-field input::placeholder,
+.interest-field select:invalid {
+  color: #6b6375;
+}
+
+.interest-field input:focus,
+.interest-field select:focus {
+  border-color: #ea4335;
+}
+
+.interest-submit {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ea4335;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.interest-submit:hover {
+  background: #d93429;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .interest-container {
+    gap: 36px;
+  }
+
+  .interest-content h2 {
+    font-size: 34px;
+  }
+
+  .interest-description {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .interest-section {
+    padding: 60px 18px;
+  }
+
+  .interest-container {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .interest-content h2 {
+    font-size: 30px;
+  }
+
+  .interest-form-card {
+    padding: 22px;
+  }
+}

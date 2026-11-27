@@ -1,0 +1,96 @@
+AboutSymposium.css .about-symposium-section {
+  width: 100%;
+  padding: 96px 24px;
+  background: #ffffff;
+}
+
+.about-symposium-container {
+  max-width: 1088px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 64px;
+}
+
+/* Image */
+
+.about-symposium-image {
+  width: 100%;
+  aspect-ratio: 512 / 384;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px #e0e7f0, 0 10px 28px rgba(15, 23, 42, 0.1);
+}
+
+.about-symposium-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Content */
+
+.about-symposium-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.about-symposium-dash {
+  display: block;
+  width: 36px;
+  height: 3px;
+  background: #ea4335;
+  border-radius: 999px;
+}
+
+.about-symposium-content h2 {
+  margin: 0;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 52px;
+  letter-spacing: -0.8px;
+}
+
+.about-symposium-content p {
+  margin: 0;
+  color: #5d6b80;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .about-symposium-container {
+    gap: 36px;
+  }
+
+  .about-symposium-content h2 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+
+@media (max-width: 700px) {
+  .about-symposium-section {
+    padding: 60px 18px;
+  }
+
+  .about-symposium-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .about-symposium-content h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+}

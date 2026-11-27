@@ -1,0 +1,193 @@
+.why-attend-section {
+  width: 100%;
+  padding: 96px 24px;
+  background: rgba(244, 247, 251, 0.7);
+}
+
+.why-attend-container {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+/* Header */
+
+.why-attend-header {
+  max-width: 672px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.why-attend-dash {
+  display: block;
+  width: 36px;
+  height: 3px;
+  border-radius: 999px;
+  background: #ea4335;
+}
+
+.why-attend-header h2 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 52px;
+  letter-spacing: -0.8px;
+}
+
+.why-attend-header p {
+  margin: 0;
+  color: #5d6b80;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+/* Content Rows */
+
+.why-attend-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  margin-bottom: 112px;
+}
+
+.why-attend-row:last-child {
+  margin-bottom: 0;
+}
+
+/* Images */
+
+.why-attend-image {
+  flex: 1;
+  min-width: 0;
+  aspect-ratio: 512 / 409.59;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #e0e7f0;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.1);
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #dfebee, #c8dcdf);
+  color: #5d6b80;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Text Content */
+
+.why-attend-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.why-attend-content h3 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 52px;
+  letter-spacing: -0.8px;
+}
+
+.why-attend-content p {
+  margin: 0;
+  color: #5d6b80;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+/* Checklist */
+
+.why-attend-content ul {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.why-attend-content li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 28px;
+}
+
+.check-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(234, 67, 53, 0.1);
+  color: #ea4335;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .why-attend-row {
+    gap: 36px;
+  }
+
+  .why-attend-content h3 {
+    font-size: 32px;
+    line-height: 42px;
+  }
+}
+
+@media (max-width: 700px) {
+  .why-attend-section {
+    padding: 60px 18px;
+  }
+
+  .why-attend-header h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .why-attend-row,
+  .reverse-row {
+    flex-direction: column;
+    gap: 32px;
+    margin-bottom: 64px;
+  }
+
+  .why-attend-image,
+  .why-attend-content {
+    width: 100%;
+  }
+
+  .why-attend-content h3 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+}
+.why-attend-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}

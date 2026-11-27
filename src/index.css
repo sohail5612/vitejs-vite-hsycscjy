@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600;700&family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: #0f172a;
+  background: #ffffff;
+
+  /* Figma Colors */
+  --primary: #ea4335;
+  --text-primary: #0f172a;
+  --text-secondary: #5d6b80;
+  --background: #ffffff;
+  --background-warm: #fbf5f7;
+  --border-muted: rgba(17, 57, 45, 0.1);
+
+  /* Fonts */
+  --font-primary: 'Poppins', sans-serif;
+  --font-heading: 'Source Serif 4', serif;
+  --font-brand: 'Roboto', sans-serif;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+.info-icon {
+  color: var(--primary);
+}
